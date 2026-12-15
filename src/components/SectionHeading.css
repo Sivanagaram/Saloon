@@ -1,0 +1,62 @@
+.section-heading {
+  max-width: 40rem;
+  margin: 0 auto 2.75rem;
+}
+
+.section-heading--center {
+  text-align: center;
+}
+
+.section-heading--left {
+  margin-left: 0;
+  text-align: left;
+}
+
+.section-heading__eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+}
+
+.section-heading--dark .section-heading__eyebrow {
+  color: var(--gold);
+}
+
+.section-heading__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 5vw, 3.1rem);
+  font-weight: 600;
+  line-height: 1.08;
+  color: var(--ink);
+}
+
+.section-heading--dark .section-heading__title {
+  color: var(--white);
+}
+
+.section-heading__rule {
+  display: block;
+  width: 3.5rem;
+  height: 2px;
+  margin: 1.1rem auto 0;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.section-heading--left .section-heading__rule {
+  margin-left: 0;
+  background: var(--gold);
+}
+
+.section-heading__intro {
+  margin: 1.1rem 0 0;
+  font-size: 1.02rem;
+  color: var(--muted);
+}
+
+.section-heading--dark .section-heading__intro {
+  color: var(--on-dark-muted);
+}

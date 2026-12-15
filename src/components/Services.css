@@ -1,0 +1,198 @@
+.services {
+  position: relative;
+  background:
+    radial-gradient(ellipse 50% 40% at 50% 0%, rgba(201, 161, 74, 0.16), transparent 70%),
+    var(--black);
+  color: var(--white);
+}
+
+.services__grid {
+  display: grid;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.services__grid > li {
+  display: flex;
+}
+
+.service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border: 1px solid rgba(201, 161, 74, 0.22);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, #17171a 0%, #0f0f11 100%);
+  overflow: hidden;
+  transition:
+    transform 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease,
+    opacity 0.7s ease;
+}
+
+.service-card.reveal--in:hover {
+  transform: translateY(-8px);
+  border-color: rgba(201, 161, 74, 0.7);
+  box-shadow: 0 30px 50px -28px rgba(201, 161, 74, 0.5);
+}
+
+/* Image */
+.service-card__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.service-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.85) contrast(1.05);
+  transition:
+    transform 0.8s ease,
+    filter 0.8s ease;
+}
+
+.service-card__media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11, 11, 12, 0.1) 30%, rgba(15, 15, 17, 0.95) 100%);
+}
+
+.service-card:hover .service-card__media img {
+  transform: scale(1.07);
+  filter: saturate(1) contrast(1.05);
+}
+
+.service-card__num {
+  position: absolute;
+  top: 1rem;
+  left: 1.1rem;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.service-card__badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1;
+  padding: 0.35rem 1rem 0.45rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--gold-light), var(--gold) 55%, var(--gold-deep));
+  color: var(--black);
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.7);
+}
+
+.service-card__badge--ask {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  padding: 0.55rem 0.9rem;
+}
+
+/* Body */
+.service-card__body {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 0 1.6rem 1.6rem;
+  margin-top: -1.9rem;
+  z-index: 1;
+}
+
+.service-card__icon {
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(201, 161, 74, 0.55);
+  border-radius: 999px;
+  background: var(--black);
+  color: var(--gold);
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease;
+}
+
+.service-card:hover .service-card__icon {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.service-card__name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.service-card__desc {
+  margin: 0.5rem 0 1.5rem;
+  color: var(--on-dark-muted);
+}
+
+.service-card__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-top: auto;
+  min-height: 2.9rem;
+  padding: 0 1.2rem;
+  border: 1px solid rgba(201, 161, 74, 0.55);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  text-decoration: none;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.service-card__cta:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--black);
+}
+
+.service-card__cta--ask {
+  border-color: rgba(37, 211, 102, 0.55);
+  color: #7ee2a4;
+}
+
+.service-card__cta--ask:hover {
+  background: var(--whatsapp);
+  border-color: var(--whatsapp);
+  color: #fff;
+}
+
+@media (min-width: 640px) {
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .services__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

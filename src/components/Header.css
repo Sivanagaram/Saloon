@@ -1,0 +1,292 @@
+.header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  transition:
+    background-color 0.35s ease,
+    box-shadow 0.35s ease,
+    backdrop-filter 0.35s ease;
+}
+
+.header--solid {
+  background: rgba(11, 11, 12, 0.92);
+  box-shadow: 0 1px 0 rgba(201, 161, 74, 0.25);
+  backdrop-filter: blur(12px);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: var(--header-h);
+}
+
+/* Brand */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.brand__mark {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 1px solid var(--gold);
+  border-radius: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.brand__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand__name {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.brand__sub {
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* Desktop nav */
+.nav {
+  display: none;
+}
+
+.nav__list {
+  display: flex;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav__link {
+  position: relative;
+  white-space: nowrap;
+  display: block;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.86);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav__link::after {
+  content: '';
+  position: absolute;
+  left: 0.9rem;
+  right: 0.9rem;
+  bottom: 0.2rem;
+  height: 1px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.nav__link:hover {
+  color: var(--gold-light);
+}
+
+.nav__link:hover::after {
+  transform: scaleX(1);
+}
+
+/* Actions */
+.header__actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.header__call,
+.header__toggle {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--white);
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.header__call:hover,
+.header__toggle:hover {
+  border-color: var(--gold);
+  color: var(--gold-light);
+}
+
+.header__wa-long {
+  display: none;
+}
+
+
+/* Mobile menu */
+.mobile-menu {
+  position: fixed;
+  inset: var(--header-h) 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2rem var(--gutter) calc(2rem + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  background: var(--black);
+  border-top: 1px solid rgba(201, 161, 74, 0.25);
+}
+
+.mobile-menu[hidden] {
+  display: none;
+}
+
+.mobile-menu--open {
+  animation: menu-in 0.3s ease both;
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+.mobile-menu__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mobile-menu__list a {
+  display: block;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.mobile-menu__list a:active,
+.mobile-menu__list a:hover {
+  color: var(--gold-light);
+}
+
+.mobile-menu__cta {
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (min-width: 520px) {
+  .header__wa-long {
+    display: inline;
+  }
+
+  .header__wa-short {
+    display: none;
+  }
+}
+
+@media (min-width: 1120px) {
+  .nav {
+    display: block;
+  }
+
+  .header__toggle,
+  .mobile-menu {
+    display: none;
+  }
+}
+
+/* backdrop-filter would make the fixed mobile menu size itself to the header. */
+.header--open {
+  background: var(--black);
+  backdrop-filter: none;
+}
+
+.brand__name {
+  white-space: nowrap;
+}
+
+.brand__sub {
+  white-space: nowrap;
+}
+
+/* Phones: the floating call button covers calling, so keep the bar uncluttered. */
+@media (max-width: 519px) {
+  .header__call {
+    display: none;
+  }
+
+  .brand__sub {
+    font-size: 0.58rem;
+    letter-spacing: 0.16em;
+  }
+}
+
+@media (max-width: 399px) {
+  .brand {
+    gap: 0.55rem;
+  }
+
+  .brand__mark {
+    width: 2.3rem;
+    height: 2.3rem;
+    font-size: 1rem;
+  }
+
+  .brand__name {
+    font-size: 1.2rem;
+    letter-spacing: 0.08em;
+  }
+}
+
+/* Phones: the header booking button becomes a round WhatsApp icon so the
+   brand name never collides with it (the floating button is still there). */
+@media (max-width: 519px) {
+  .header__wa {
+    width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0;
+  }
+
+  .header__wa .btn__icon + span {
+    display: none;
+  }
+
+  .brand__text {
+    min-width: 0;
+  }
+
+  .brand__sub {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

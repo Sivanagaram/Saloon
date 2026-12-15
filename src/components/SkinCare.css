@@ -1,0 +1,122 @@
+.skin {
+  background: var(--cream);
+}
+
+.skin__grid {
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+}
+
+.skin__media {
+  position: relative;
+}
+
+.skin__media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 8 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.skin__media::before {
+  content: '';
+  position: absolute;
+  inset: -0.9rem 0.9rem 0.9rem -0.9rem;
+  z-index: 0;
+  border: 1px solid var(--gold);
+  border-radius: var(--radius-lg);
+  pointer-events: none;
+}
+
+.skin__media picture {
+  position: relative;
+  z-index: 1;
+  display: block;
+}
+
+.skin__tag {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  background: rgba(11, 11, 12, 0.85);
+  backdrop-filter: blur(8px);
+  color: var(--gold-light);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.skin .section-heading {
+  margin-bottom: 1.75rem;
+}
+
+.skin__chips {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.skin__chip {
+  display: block;
+  height: 100%;
+  padding: 0.95rem 1.1rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  border-radius: 0.75rem;
+  background: var(--white);
+  text-decoration: none;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.skin__chip:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+  box-shadow: var(--shadow);
+}
+
+.skin__chip-name {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.skin__chip-desc {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+@media (min-width: 560px) {
+  .skin__chips {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  .skin__grid {
+    grid-template-columns: 5fr 6fr;
+    gap: 5rem;
+  }
+
+  .skin__media img {
+    aspect-ratio: 4 / 5;
+  }
+}
