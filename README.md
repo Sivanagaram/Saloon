@@ -1,4 +1,7 @@
-# STYLE ME – Men's Beauty Parlour website
+# Men's Beauty Parlour website
+
+> The business name, address and phone number in `src/config/business.ts` are dummy
+> placeholders (URBAN EDGE, 98765 43210). Replace them with real details before going live.
 
 React + TypeScript + Vite. Static site, no backend.
 
@@ -45,5 +48,5 @@ buttons once to confirm they open the right apps.
 
 - `src/assets/stock/` — decorative grooming photography (hero, service cards, booking banner),
   free under the [Unsplash License](https://unsplash.com/license); source links in
-  `src/config/stock.ts`. These are mood images, not photos of STYLE ME, and are never used in the Gallery.
-- `src/assets/photos/` — genuine STYLE ME photos (About + Gallery). See the README in that folder.
+  `src/config/stock.ts`. These are mood images, not photos of the parlour, and are never used in the Gallery.
+- `src/assets/photos/` — genuine photos of the parlour (About + Gallery). See the README in that folder.

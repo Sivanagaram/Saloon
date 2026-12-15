@@ -8,7 +8,7 @@ import './FloatingActions.css';
 export function FloatingActions() {
   return (
     <div className="floating">
-      <a className="floating__btn floating__btn--call" href={telUrl} aria-label={`Call STYLE ME on ${business.phoneDisplay}`}>
+      <a className="floating__btn floating__btn--call" href={telUrl} aria-label={`Call ${business.name} on ${business.phoneDisplay}`}>
         <Phone size={22} />
       </a>
       <a

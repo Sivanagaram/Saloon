@@ -1,5 +1,5 @@
 /**
- * Decorative mood photography (NOT photos of STYLE ME).
+ * Decorative mood photography (NOT photos of the parlour).
  * Used only for the hero, service cards, skin-care section and booking banner — never in the Gallery,
  * which is reserved for genuine photos of the parlour.
  *

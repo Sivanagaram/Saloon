@@ -1,5 +1,5 @@
 /**
- * Real photographs of STYLE ME.
+ * Real photographs of the parlour.
  *
  * To add or replace a photo: save it in `src/assets/photos/` using the `file`
  * name below (jpg, jpeg, png or webp all work). Missing files are skipped
@@ -21,26 +21,26 @@ export interface GalleryPhoto {
 export const galleryPhotos: GalleryPhoto[] = [
   {
     file: 'storefront',
-    alt: 'STYLE ME shop front with signboard and window posters, Kanuru',
-    caption: 'Our parlour, Kanuru',
+    alt: 'Parlour shop front with signboard and window posters',
+    caption: 'Our parlour',
     shape: 'tall',
   },
   {
     file: 'interior',
-    alt: 'Inside STYLE ME: a customer in the styling chair with mirrors and the checkered floor',
+    alt: 'Inside the parlour: a customer in the styling chair with mirrors and the checkered floor',
     caption: 'Inside the parlour',
     shape: 'tall',
   },
   {
     file: 'parlour-1',
-    alt: 'Inside STYLE ME Men’s Beauty Parlour',
-    caption: 'At STYLE ME',
+    alt: 'Inside the men’s beauty parlour',
+    caption: 'In the parlour',
     shape: 'tall',
   },
   {
     file: 'parlour-2',
-    alt: 'Inside STYLE ME Men’s Beauty Parlour',
-    caption: 'At STYLE ME',
+    alt: 'Inside the men’s beauty parlour',
+    caption: 'In the parlour',
     shape: 'tall',
   },
 ];

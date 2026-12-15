@@ -15,13 +15,13 @@ export function About() {
           {photo ? (
             <img
               src={photo}
-              alt={`${business.name} ${business.category} shop front, Kanuru`}
+              alt={`${business.name} ${business.category} shop front`}
               loading="lazy"
               decoding="async"
             />
           ) : (
             <div className="about__placeholder" aria-hidden="true">
-              <span className="about__monogram">SM</span>
+              <span className="about__monogram">{business.monogram}</span>
               <span className="about__ph-name">{business.name}</span>
               <span className="about__ph-cat">{business.category}</span>
               <Scissors size={26} strokeWidth={1.3} className="about__ph-icon" />
@@ -41,7 +41,7 @@ export function About() {
           <ul className="about__points">
             <li>
               <MapPin size={20} aria-hidden="true" />
-              <span>Kanuru - Autonagar Rd, Kanuru</span>
+              <span>{business.street}</span>
             </li>
             <li>
               <Clock size={20} aria-hidden="true" />

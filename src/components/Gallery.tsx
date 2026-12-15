@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Camera, ChevronLeft, ChevronRight, Navigation, X } from 'lucide-react';
+import { business } from '../config/business';
 import { availablePhotos } from '../config/gallery';
 import { mapsDirectionsUrl, whatsappUrl } from '../utils/links';
 import { ButtonLink } from './Button';
@@ -37,8 +38,8 @@ export function Gallery() {
       <div className="container">
         <SectionHeading
           eyebrow="Gallery"
-          title="Inside STYLE ME"
-          intro="Real photos from our parlour in Kanuru."
+          title={`Inside ${business.name}`}
+          intro="Real photos from our parlour."
         />
 
         {count > 0 ? (
@@ -56,7 +57,7 @@ export function Gallery() {
           <div className="gallery__empty">
             <Camera size={34} strokeWidth={1.3} aria-hidden="true" />
             <p className="gallery__empty-title">Photos of our parlour are on the way</p>
-            <p className="gallery__empty-text">Until then, come and see us in person on Kanuru - Autonagar Road.</p>
+            <p className="gallery__empty-text">Until then, come and see us in person on {business.street}.</p>
             <div className="gallery__empty-actions">
               <ButtonLink href={mapsDirectionsUrl} external variant="gold" icon={<Navigation size={18} />}>
                 Get Directions

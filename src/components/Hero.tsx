@@ -22,7 +22,7 @@ export function Hero() {
         <div className="hero__content">
           <p className="hero__eyebrow">
             <span aria-hidden="true" className="hero__dash" />
-            Kanuru · Andhra Pradesh
+            {business.locality}
           </p>
           <h1 className="hero__title">
             {business.name}
@@ -56,7 +56,7 @@ export function Hero() {
             <Clock size={16} aria-hidden="true" /> {business.openingHours}
           </p>
           <p className="hero__card-meta">
-            <MapPin size={16} aria-hidden="true" /> Kanuru - Autonagar Rd, Kanuru
+            <MapPin size={16} aria-hidden="true" /> {business.street}
           </p>
         </aside>
       </div>

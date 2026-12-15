@@ -1,5 +1,6 @@
 import { ArrowUpRight, Scissors } from 'lucide-react';
 import type { ReactNode } from 'react';
+import { business } from '../config/business';
 import { featuredServices, formatPrice, showContactForPriceLabel, type ServiceIcon } from '../config/services';
 import { serviceImages } from '../config/stock';
 import { serviceEnquiryUrl, whatsappUrl } from '../utils/links';
@@ -30,7 +31,7 @@ export function Services() {
           {featuredServices.map((s, i) => {
             const hasPrice = s.price !== null;
             const href = hasPrice
-              ? whatsappUrl(`Hello STYLE ME, I would like to book a ${s.name} appointment.`)
+              ? whatsappUrl(`Hello ${business.name}, I would like to book a ${s.name} appointment.`)
               : serviceEnquiryUrl(s.name);
             return (
               <li key={s.id}>

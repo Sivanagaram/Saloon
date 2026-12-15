@@ -1,11 +1,13 @@
 /**
- * Business details for STYLE ME.
+ * Business details. Currently DUMMY placeholder data — replace with real details when ready.
  * Edit this file to change contact details, hours or the About text.
  * Everything on the site reads from here — do not hard-code these values elsewhere.
  */
 
 export interface BusinessInfo {
   name: string;
+  /** Two-letter mark used in the logo badge. */
+  monogram: string;
   category: string;
   tagline: string;
   heroText: string;
@@ -14,6 +16,10 @@ export interface BusinessInfo {
   /** International format without "+", used for wa.me and tel: links. */
   phoneInternational: string;
   address: string;
+  /** Short street + area, shown in compact places. */
+  street: string;
+  /** Small eyebrow text above the hero heading. */
+  locality: string;
   openingHours: string;
   whatsappMessage: string;
   /**
@@ -24,19 +30,22 @@ export interface BusinessInfo {
 }
 
 export const business: BusinessInfo = {
-  name: 'STYLE ME',
+  name: 'URBAN EDGE',
+  monogram: 'UE',
   category: "Men's Beauty Parlour",
   tagline: 'Your Style. Your Confidence.',
   heroText:
-    'Sharp cuts, clean shaves, well-kept beards and fresh skin — right here on Kanuru - Autonagar Road. Walk in or book your slot on WhatsApp.',
-  phoneDisplay: '7207444131',
-  phoneInternational: '917207444131',
-  address: 'FMXP+WQP, Kanuru - Autonagar Rd, Kanuru, Andhra Pradesh 520007',
+    'Sharp cuts, clean shaves, well-kept beards and fresh skin — right here on Main Road, Green Park Colony. Walk in or book your slot on WhatsApp.',
+  phoneDisplay: '9876543210',
+  phoneInternational: '919876543210',
+  address: '12, Main Road, Green Park Colony, Hyderabad, Telangana 500001',
+  street: 'Main Road, Green Park Colony',
+  locality: 'Green Park · Hyderabad',
   openingHours: '8:00 AM – 10:00 PM',
   whatsappMessage:
-    'Hello STYLE ME, I would like to enquire about your services and book an appointment.',
+    'Hello URBAN EDGE, I would like to enquire about your services and book an appointment.',
   about: [
-    "STYLE ME is a men's beauty parlour in Kanuru, on Kanuru - Autonagar Road. We offer hair cuts, shaving, beard trimming, facials, D-Tan and other skin and hair care for men who want to look and feel their best.",
+    "URBAN EDGE is a men's beauty parlour on Main Road, Green Park Colony, Hyderabad. We offer hair cuts, shaving, beard trimming, facials, D-Tan and other skin and hair care for men who want to look and feel their best.",
     'Message us on WhatsApp to book an appointment, or call us during opening hours from 8:00 AM to 10:00 PM.',
   ],
 };

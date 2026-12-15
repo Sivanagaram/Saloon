@@ -12,4 +12,4 @@ export const mapsDirectionsUrl = `https://www.google.com/maps/dir/?api=1&destina
 export const mapsEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(business.address)}&output=embed`;
 
 export const serviceEnquiryUrl = (serviceName: string): string =>
-  whatsappUrl(`Hello STYLE ME, I would like to know the price of ${serviceName} and book an appointment.`);
+  whatsappUrl(`Hello ${business.name}, I would like to know the price of ${serviceName} and book an appointment.`);

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { business } from '../config/business';
 import { categories, formatPrice, servicesIn, showContactForPriceLabel, type ServiceCategory } from '../config/services';
 import { serviceEnquiryUrl, whatsappUrl } from '../utils/links';
 import { WhatsAppIcon } from './icons';
@@ -56,7 +57,7 @@ export function ServiceMenu() {
                 className="menu__ask"
                 href={
                   s.price !== null
-                    ? whatsappUrl(`Hello STYLE ME, I would like to book a ${s.name} appointment.`)
+                    ? whatsappUrl(`Hello ${business.name}, I would like to book a ${s.name} appointment.`)
                     : serviceEnquiryUrl(s.name)
                 }
                 target="_blank"

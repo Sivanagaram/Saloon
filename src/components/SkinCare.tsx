@@ -1,4 +1,5 @@
 import { Sparkles } from 'lucide-react';
+import { business } from '../config/business';
 import { servicesIn } from '../config/services';
 import { facialImage } from '../config/stock';
 import { serviceEnquiryUrl, whatsappUrl } from '../utils/links';
@@ -44,7 +45,7 @@ export function SkinCare() {
           </ul>
 
           <ButtonLink
-            href={whatsappUrl('Hello STYLE ME, I would like to know about your facial and skin care services.')}
+            href={whatsappUrl(`Hello ${business.name}, I would like to know about your facial and skin care services.`)}
             external
             variant="gold"
             icon={<WhatsAppIcon size={18} />}

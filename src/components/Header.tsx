@@ -37,7 +37,7 @@ export function Header() {
     <header className={`header ${scrolled || open ? 'header--solid' : ''} ${open ? 'header--open' : ''}`}>
       <div className="container header__inner">
         <a href="#home" className="brand" onClick={close} aria-label={`${business.name} – home`}>
-          <span className="brand__mark" aria-hidden="true">SM</span>
+          <span className="brand__mark" aria-hidden="true">{business.monogram}</span>
           <span className="brand__text">
             <span className="brand__name">{business.name}</span>
             <span className="brand__sub">{business.category}</span>

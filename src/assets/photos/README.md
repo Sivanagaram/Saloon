@@ -1,10 +1,10 @@
 # Business photos
 
-Save genuine STYLE ME photos here with these names (any of .jpg / .jpeg / .png / .webp):
+Save genuine photos of the parlour here with these names (any of .jpg / .jpeg / .png / .webp):
 
 | File name        | What it shows                                   | Used in              |
 |------------------|-------------------------------------------------|----------------------|
-| `storefront`     | Shop front with the STYLE ME signboard          | About + Gallery      |
+| `storefront`     | Shop front with the signboard          | About + Gallery      |
 | `interior`       | Customer in the chair, mirrors, checkered floor | Gallery              |
 | `parlour-1`      | Inside the parlour (photo 3)                    | Gallery              |
 | `parlour-2`      | Inside the parlour (photo 4)                    | Gallery              |
